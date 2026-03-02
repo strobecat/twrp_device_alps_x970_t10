@@ -15,5 +15,5 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_manning.mk
+    $(LOCAL_DIR)/omni_x970_t10.mk
 

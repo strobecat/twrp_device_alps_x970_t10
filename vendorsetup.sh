@@ -14,6 +14,6 @@
 # limitations under the License.
 #
 #
-add_lunch_combo omni_manning-userdebug
-add_lunch_combo omni_manning-eng
-add_lunch_combo omni_manning-user
+add_lunch_combo omni_x970_t10-userdebug
+add_lunch_combo omni_x970_t10-eng
+add_lunch_combo omni_x970_t10-user

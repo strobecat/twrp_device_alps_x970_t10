@@ -21,12 +21,10 @@ $(call inherit-product, vendor/omni/config/common.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
 
 # Release name
-PRODUCT_RELEASE_NAME := Lenovo K8 Note
+PRODUCT_RELEASE_NAME := M20 4G(M3K1)
 
-PRODUCT_DEVICE			:= manning
-PRODUCT_NAME			:= omni_manning
-PRODUCT_BRAND			:= lenovo
-PRODUCT_MODEL			:= Lenovo K8 Note
-PRODUCT_MANUFACTURER		:= lenovo
-
-PRODUCT_BUILD_PROP_OVERRIDES += PRODUCT_NAME=manning_retail
+PRODUCT_DEVICE := x970_t10
+PRODUCT_NAME := omni_x970_t10
+PRODUCT_BRAND := Teclast
+PRODUCT_MODEL := M20 4G(M3K1)
+PRODUCT_MANUFACTURER := Teclast

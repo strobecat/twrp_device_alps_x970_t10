@@ -57,11 +57,7 @@ TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 
 # Kernel
-TARGET_PREBUILT_KERNEL = device/lenovo/manning/Image.gz-dtb
-# Comment the above and uncomment the below if you want to compile kernel instead of using the prebuilt one
-# BOARD_KERNEL_IMAGE_NAME := Image.gz-dtb
-# TARGET_KERNEL_SOURCE := kernel/lenovo/manning
-# TARGET_KERNEL_CONFIG := manning_defconfig
+TARGET_PREBUILT_KERNEL = device/alps/x970_t10/Image.gz-dtb
 BOARD_KERNEL_BASE := 0x40078000
 BOARD_KERNEL_PAGESIZE := 2048
 BOARD_RAMDISK_OFFSET := 0x04f88000
@@ -76,11 +72,6 @@ BOARD_MKBOOTIMG_ARGS := --kernel_offset $(BOARD_KERNEL_OFFSET) --ramdisk_offset 
 BOARD_HAS_NO_SELECT_BUTTON := true
 RECOVERY_SDCARD_ON_DATA := true
 
-# Resolution
-DEVICE_RESOLUTION := 1080x1920
-TARGET_SCREEN_WIDTH := 1080
-TARGET_SCREEN_HEIGHT := 1920
-
 # TWRP stuff
 TW_THEME := portrait_hdpi
 TARGET_RECOVERY_PIXEL_FORMAT := "BGRA_8888"
@@ -92,16 +83,15 @@ TW_DEFAULT_BRIGHTNESS := 100
 TW_EXCLUDE_SUPERSU := true
 TW_INCLUDE_FB2PNG := true
 TW_USE_MODEL_HARDWARE_ID_FOR_DEVICE_ID := true
-TW_DEFAULT_LANGUAGE := en
+TW_DEFAULT_LANGUAGE := zh_CN
 TW_NO_SCREEN_BLANK := true
 TW_REBOOT_RECOVERY := true
 RECOVERY_SDCARD_ON_DATA := true
 TW_DEFAULT_EXTERNAL_STORAGE := true
 TW_CUSTOM_CPU_TEMP_PATH := /sys/devices/virtual/thermal/thermal_zone1/temp
 TW_HAVE_SELINUX := true
-TW_DEFAULT_LANGUAGE := en
 TW_HAS_MTP := true
 TW_MTP_DEVICE := /dev/mtp_usb
-TARGET_RECOVERY_FSTAB := device/lenovo/manning/recovery.fstab
+TARGET_RECOVERY_FSTAB := device/alps/x970_t10/recovery.fstab
 LZMA_RAMDISK_TARGETS := recovery
 
